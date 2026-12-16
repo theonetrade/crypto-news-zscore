@@ -1,0 +1,17 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# run artefacts
+positions_daily.csv
+
+# agent and IDE temp files
+AGENT_RULES.md
+AGENTS.md
+CLAUDE.md
+.vscode
+.claude
+.agents
+.cursor
