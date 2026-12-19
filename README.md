@@ -41,6 +41,9 @@ The data files are a public sample licensed CC BY-NC 4.0:
 | `headlines_2026-02_2026-04.parquet` | 25,407 crypto headlines, February to April 2026, each scored once in [−1, 1] for every coin it mentions: `published_at`, `ingested_at`, `coins`, `score`, `headline`, `news_type`, `source` |
 | `prices_1h.parquet` | Hourly closes of 36 Binance USDT pairs, 2026-02-01 to 2026-05-04: `ts`, `symbol`, `close` |
 
+Data: [katelabs](https://katelabs.io), dataset [katelabs/crypto-news-scored](https://huggingface.co/datasets/katelabs/crypto-news-scored), CC BY-NC 4.0.  
+Method: Senkevich, A. (2026), "The flow, not the headline", SSRN, https://doi.org/10.2139/ssrn.7669918.
+
 ## The rule
 
 The unit of data is the pair headline × coin: a headline about three coins is three pairs with
